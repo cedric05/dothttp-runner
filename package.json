@@ -1100,7 +1100,7 @@
 		"test": "node ./out/test/runTest.js"
 	},
 	"devDependencies": {
-		"@babel/core": "8.0.7",
+		"@babel/core": "8.1.2",
 		"@stoplight/json-schema-sampler": "0.3.0",
 		"@types/dateformat": "^5.0.2",
 		"@types/glob": "^9.0.0",
@@ -1109,7 +1109,7 @@
 		"@types/lodash": "^4.17.16",
 		"@types/mime-types": "^3.0.1",
 		"@types/mocha": "^10.0.9",
-		"@types/node": "^26.6.4",
+		"@types/node": "^26.6.6",
 		"@types/openapi-to-postmanv2": "^5.0.0",
 		"@types/prop-types": "^15.7.14",
 		"@types/semver": "^7.8.0",
@@ -1140,7 +1140,7 @@
 		"webpack-cli": "^6.0.1"
 	},
 	"dependencies": {
-		"axios": "^1.6.7",
+		"axios": "1.21.1",
 		"buffer": "^6.0.3",
 		"curl-to-har": "^1.0.1",
 		"curl-to-postmanv2": "^1.8.7",
